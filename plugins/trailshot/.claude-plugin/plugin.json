@@ -6,6 +6,7 @@
   "author": { "name": "Lucas Novais", "url": "https://trailshot.app" },
   "homepage": "https://trailshot.app/docs/mcp/",
   "repository": "https://github.com/lucasndas/trailshot-releases",
+  "license": "SEE LICENSE IN https://trailshot.app/terms/",
   "keywords": ["screenshot", "screen recording", "gif", "hdr", "windows", "annotation", "ui automation", "documentation", "mcp"],
   "userConfig": {
     "token": {
