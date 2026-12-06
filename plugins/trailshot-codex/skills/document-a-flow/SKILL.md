@@ -3,6 +3,8 @@ name: document-a-flow
 description: Document how to do something in a Windows app as a numbered set of annotated screenshots (and optionally a GIF), using the Trailshot MCP tools. Use when the user asks to "document how to do X", "take screenshots of each step", write a how-to or tutorial with images, or show proof that a UI change works.
 ---
 
+<!-- Gerado de docs/fonte/documentar-um-fluxo.md (tools/docs.py): não edite aqui. -->
+
 # Document a flow with Trailshot
 
 Trailshot's tools (`capture`, `annotate`, `record`, `list_windows`, `find_elements`, and the optional `desktop_*` actions) do the work. Follow these steps.

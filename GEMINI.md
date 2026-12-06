@@ -1,5 +1,7 @@
 # Trailshot
 
+<!-- Gerado de docs/fonte/documentar-um-fluxo.md (tools/docs.py): não edite aqui. -->
+
 The trailshot MCP server takes screenshots and records the screen on Windows (it needs the Trailshot app from https://trailshot.app running). Call get_settings first to learn the limits the user set; use list_windows / list_monitors to find targets, capture for images (it can annotate, blur personal data and copy to the clipboard if allowed), annotate to mark up a saved image, find_elements for exact positions of buttons and fields, and record for MP4 or GIF.
 
 ## Document a flow with Trailshot

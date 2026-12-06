@@ -74,13 +74,21 @@ Muitas ferramentas de print para agentes só enxergam páginas da web. O Trailsh
 2. Em Configurações, **Agentes de IA**, ligue **Permitir agentes de IA** e copie a configuração do seu programa (**Claude Code**, **Codex**, **Cursor** ou **VS Code**): ela já vem com a sua chave de acesso e o caminho certo do Trailshot. Isso deixa o agente ver a tela; usar os programas continua desligado até você permitir em Ações do agente.
 3. Cole onde o seu agente lê os servidores MCP (veja o seu programa abaixo) e abra uma conversa nova.
 
-**Claude Code:** clique em **Claude Code** no Trailshot e cole no terminal. Para digitar à mão (PowerShell):
+<!-- gerado:conectar-md (fonte: docs/fonte/conectar.toml; rode python tools/docs.py, não edite aqui) -->
+**Claude Code:** Clique em **Claude Code** no Trailshot e cole no terminal. Para digitar à mão (PowerShell):
 
 ```powershell
 claude mcp add --scope user trailshot --env TRAILSHOT_TOKEN=SUA_CHAVE -- "$env:LOCALAPPDATA\Programs\Trailshot\trailshot.exe" --mcp
 ```
 
-**Cursor e Claude Desktop:** clique em **Cursor** no Trailshot e cole no arquivo de MCP do programa: no Cursor, `~/.cursor/mcp.json` (Configurações, MCP); no Claude Desktop, Configurações, Desenvolvedor, Editar configuração. Ele tem este formato:
+Ou instale como plugin, que traz também uma skill para documentar um fluxo passo a passo. No Claude Code, rode estas linhas; ele pede a sua chave de acesso:
+
+```
+/plugin marketplace add lucasndas/trailshot-releases
+/plugin install trailshot@trailshot
+```
+
+**Cursor e Claude Desktop:** Clique em **Cursor** no Trailshot e cole no arquivo de MCP do programa: no Cursor, `~/.cursor/mcp.json` (Configurações, MCP); no Claude Desktop, Configurações, Desenvolvedor, Editar configuração. Ele tem este formato:
 
 ```json
 {
@@ -94,7 +102,7 @@ claude mcp add --scope user trailshot --env TRAILSHOT_TOKEN=SUA_CHAVE -- "$env:L
 }
 ```
 
-**VS Code:** clique em **VS Code** no Trailshot e cole no `mcp.json` (ele usa `servers` no lugar de `mcpServers` e `"type": "stdio"`):
+**VS Code:** Clique em **VS Code** no Trailshot e cole no `mcp.json` (ele usa `servers` no lugar de `mcpServers`):
 
 ```json
 {
@@ -109,13 +117,13 @@ claude mcp add --scope user trailshot --env TRAILSHOT_TOKEN=SUA_CHAVE -- "$env:L
 }
 ```
 
-**Codex:** clique em **Codex** no Trailshot e cole no terminal (PowerShell):
+**Codex:** Clique em **Codex** no Trailshot e cole no terminal (PowerShell):
 
 ```powershell
 codex mcp add trailshot --env TRAILSHOT_TOKEN=SUA_CHAVE -- "$env:LOCALAPPDATA\Programs\Trailshot\trailshot.exe" --mcp
 ```
 
-**Plugin do Codex** (traz também a skill *document-a-flow*): guarde a chave de acesso uma vez como variável de ambiente do usuário, adicione o marketplace e reinicie o Codex:
+Ou instale como plugin, que traz também a mesma skill. Guarde a chave de acesso uma vez, adicione o plugin e reinicie o Codex (PowerShell):
 
 ```powershell
 setx TRAILSHOT_TOKEN "SUA_CHAVE"
@@ -123,22 +131,12 @@ codex plugin marketplace add lucasndas/trailshot-releases
 codex plugin add trailshot@trailshot
 ```
 
-**Plugin do Claude Code** (traz também a skill *document-a-flow*, que documenta um fluxo passo a passo): no Claude Code, rode
-
-```
-/plugin marketplace add lucasndas/trailshot-releases
-/plugin install trailshot@trailshot
-```
-
-e cole sua chave de acesso quando ele pedir.
-
-**Extensão do Gemini CLI:**
+**Gemini CLI:** Instale a extensão no terminal. Ela pede a sua chave de acesso (Copiar, ao lado de Chave de acesso no Trailshot):
 
 ```powershell
 gemini extensions install https://github.com/lucasndas/trailshot-releases
 ```
-
-Ela pede a chave de acesso durante a instalação.
+<!-- /gerado:conectar-md -->
 
 Escrevendo à mão, troque `SUA_CHAVE` pela sua chave de acesso (Copiar, ao lado de Chave de acesso) e, no JSON, `SEU_USUARIO` pela pasta do seu usuário do Windows. O mais fácil é colar o que o Trailshot copia, que já vem pronto. O Trailshot funciona como servidor MCP local via stdio: sem porta de rede. Guarde a chave nas configurações do seu usuário, não num arquivo de projeto que vai para o git; se ela vazar, clique em **Gerar nova** nas Configurações.
 

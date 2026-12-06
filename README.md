@@ -74,13 +74,21 @@ Many screenshot tools for agents only see web pages. Trailshot captures whatever
 2. In Settings, **AI agents**, turn on **Allow AI agents** and copy the setup for your app (**Claude Code**, **Codex**, **Cursor** or **VS Code**): it already has your access token and the right path to Trailshot. That lets the agent see the screen; using your apps stays off until you allow it under Agent actions.
 3. Paste it where your agent reads MCP servers (see your app below), then start a new chat.
 
-**Claude Code:** click **Claude Code** in Trailshot and paste it in the terminal. To type it yourself (PowerShell):
+<!-- gerado:conectar-md (fonte: docs/fonte/conectar.toml; rode python tools/docs.py, não edite aqui) -->
+**Claude Code:** Click **Claude Code** in Trailshot and paste it in the terminal. To type it yourself (PowerShell):
 
 ```powershell
 claude mcp add --scope user trailshot --env TRAILSHOT_TOKEN=YOUR_TOKEN -- "$env:LOCALAPPDATA\Programs\Trailshot\trailshot.exe" --mcp
 ```
 
-**Cursor and Claude Desktop:** click **Cursor** in Trailshot and paste it into the app's MCP file: in Cursor, `~/.cursor/mcp.json` (Settings, MCP); in Claude Desktop, Settings, Developer, Edit Config. It looks like this:
+Or install it as a plugin, which also adds a skill for documenting a flow step by step. In Claude Code, run these lines; it asks for your access token:
+
+```
+/plugin marketplace add lucasndas/trailshot-releases
+/plugin install trailshot@trailshot
+```
+
+**Cursor and Claude Desktop:** Click **Cursor** in Trailshot and paste it into the app's MCP file: in Cursor, `~/.cursor/mcp.json` (Settings, MCP); in Claude Desktop, Settings, Developer, Edit Config. It looks like this:
 
 ```json
 {
@@ -94,7 +102,7 @@ claude mcp add --scope user trailshot --env TRAILSHOT_TOKEN=YOUR_TOKEN -- "$env:
 }
 ```
 
-**VS Code:** click **VS Code** in Trailshot and paste it into `mcp.json` (it uses `servers` instead of `mcpServers`, plus `"type": "stdio"`):
+**VS Code:** Click **VS Code** in Trailshot and paste it into `mcp.json` (it uses `servers` instead of `mcpServers`):
 
 ```json
 {
@@ -109,13 +117,13 @@ claude mcp add --scope user trailshot --env TRAILSHOT_TOKEN=YOUR_TOKEN -- "$env:
 }
 ```
 
-**Codex:** click **Codex** in Trailshot and paste it in the terminal (PowerShell):
+**Codex:** Click **Codex** in Trailshot and paste it in the terminal (PowerShell):
 
 ```powershell
 codex mcp add trailshot --env TRAILSHOT_TOKEN=YOUR_TOKEN -- "$env:LOCALAPPDATA\Programs\Trailshot\trailshot.exe" --mcp
 ```
 
-**Codex plugin** (adds the *document-a-flow* skill too): save your access token once as a user environment variable, then add the marketplace and restart Codex:
+Or install it as a plugin, which also adds the same skill. Save your access token once, add the plugin and restart Codex (PowerShell):
 
 ```powershell
 setx TRAILSHOT_TOKEN "YOUR_TOKEN"
@@ -123,22 +131,12 @@ codex plugin marketplace add lucasndas/trailshot-releases
 codex plugin add trailshot@trailshot
 ```
 
-**Claude Code plugin** (adds the *document-a-flow* skill too): in Claude Code, run
-
-```
-/plugin marketplace add lucasndas/trailshot-releases
-/plugin install trailshot@trailshot
-```
-
-and paste your access token when it asks.
-
-**Gemini CLI extension:**
+**Gemini CLI:** Install the extension in the terminal. It asks for your access token (Copy, next to Access token in Trailshot):
 
 ```powershell
 gemini extensions install https://github.com/lucasndas/trailshot-releases
 ```
-
-It asks for your access token during install.
+<!-- /gerado:conectar-md -->
 
 Writing it by hand, replace `YOUR_TOKEN` with your access token (Copy, next to Access token) and, in the JSON, `YOUR_USER` with your Windows user folder. Easiest is to paste what Trailshot copies, which comes ready. Trailshot runs as a local stdio MCP server: no network port. Keep the token in your user-level settings, not in a project file you commit; if it leaks, click **New token** in Settings.
 

@@ -12,10 +12,12 @@ It also adds the **document-a-flow** skill: ask Claude to "document how to do X"
 
 ## Install
 
+<!-- gerado:codigo:cmd-claude-plugin (fonte: docs/fonte/conectar.toml; rode python tools/docs.py, não edite aqui) -->
 ```
 /plugin marketplace add lucasndas/trailshot-releases
 /plugin install trailshot@trailshot
 ```
+<!-- /gerado:codigo:cmd-claude-plugin -->
 
 Claude Code asks for the access token when the plugin is enabled; it is stored as a secret.
 
