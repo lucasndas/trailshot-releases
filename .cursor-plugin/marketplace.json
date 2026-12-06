@@ -1,0 +1,7 @@
+{
+  "name": "trailshot",
+  "owner": { "name": "Lucas Novais", "url": "https://trailshot.app" },
+  "plugins": [
+    { "name": "trailshot", "source": "plugins/trailshot", "description": "Screenshots and screen recording on Windows for AI agents." }
+  ]
+}

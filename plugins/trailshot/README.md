@@ -1,4 +1,4 @@
-# Trailshot plugin for Claude Code
+# Trailshot plugin for Claude Code and Cursor
 
 Screenshots and screen recording on Windows for Claude. With this plugin Claude can capture a monitor, a region or a single window (even when it is covered) with correct colors when HDR is on, draw arrows, boxes, text and blur on the image, record MP4 or GIF, and find the exact position of buttons and fields through UI Automation. Agent actions (clicking and typing in apps) are a separate opt-in in the app.
 
@@ -18,6 +18,8 @@ It also adds the **document-a-flow** skill: ask Claude to "document how to do X"
 ```
 
 Claude Code asks for the access token when the plugin is enabled; it is stored as a secret.
+
+The same folder is also a **Cursor** plugin (`.cursor-plugin/plugin.json`): after installing it, set the access token under Plugins → Configure.
 
 ## Privacy
 
