@@ -14,8 +14,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lucasndas/trailshot-releases/releases/latest/download/trailshot-setup.exe"><b>Download for Windows</b></a> (4 MB installer)
-  &nbsp;&nbsp;&nbsp;
+  <a href="https://get.microsoft.com/installer/download/9NTB55V2XNVS?referrer=appbadge&source=github"><picture><source media="(prefers-color-scheme: dark)" srcset="https://get.microsoft.com/images/en-us%20light.svg"><img src="https://get.microsoft.com/images/en-us%20dark.svg" width="200" alt="Get it from Microsoft Store"></picture></a>
+</p>
+
+<p align="center">
   <a href="#connect-your-agent">Connect your agent</a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://trailshot.app">trailshot.app</a>
@@ -294,15 +296,16 @@ Every change applies right away, with no save button. Shortcuts are configurable
 
 ## Install
 
-1. Download **[trailshot-setup.exe](https://github.com/lucasndas/trailshot-releases/releases/latest/download/trailshot-setup.exe)** (always the latest version).
-2. Open the installer. It installs just for your user, without asking for an administrator password.
-3. Trailshot lives in the tray, by the clock. Right-click it to open Settings.
+1. Install from the **[Microsoft Store](https://get.microsoft.com/installer/download/9NTB55V2XNVS?referrer=appbadge&source=github)**: the link downloads a small installer from Microsoft that puts Trailshot on your PC, with no warning from Windows. It's also on the [Store page](https://apps.microsoft.com/detail/9NTB55V2XNVS).
+2. Trailshot lives in the tray, by the clock. Right-click it to open Settings.
 
 Next: [connect your agent](#connect-your-agent).
 
+**Rather skip the Store?** Download **[trailshot-setup.exe](https://github.com/lucasndas/trailshot-releases/releases/latest/download/trailshot-setup.exe)** (4 MB, always the latest version) and open it. It installs just for your user, without asking for an administrator password, and gets new versions as soon as they are out.
+
 Rather not install? Download **trailshot.exe** from the [latest version](https://github.com/lucasndas/trailshot-releases/releases/latest) and open it directly (agent actions need the installer, which brings the agent-desktop component).
 
-**"Windows protected your PC"**: that's SmartScreen; the installer isn't digitally signed yet, so Windows shows this warning the first time. Click *More info* and then *Run anyway*.
+**"Windows protected your PC"** (only with the GitHub installer or `trailshot.exe`): that's SmartScreen; they aren't digitally signed yet, so Windows shows this warning the first time. Click *More info* and then *Run anyway*.
 
 **To check your download**, get `SHA256SUMS.txt` from the same [release](https://github.com/lucasndas/trailshot-releases/releases/latest), then in PowerShell, in the download folder, run `Get-FileHash .\trailshot-setup.exe`. The `Hash` it shows must match the line for `trailshot-setup.exe` in `SHA256SUMS.txt` (upper or lower case doesn't matter).
 
@@ -312,7 +315,7 @@ Rather not install? Download **trailshot.exe** from the [latest version](https:/
 
 ## Updates
 
-Trailshot checks for new versions on its own and lets you know with a notification; one click updates and reopens it. After updating, another notification shows what changed, and the What's new page in Settings keeps the history of every version. You can turn the checks off in Settings → General.
+Installed from the Microsoft Store, the Store updates it (a new version gets there after Microsoft's certification). With the GitHub installer, Trailshot checks for new versions on its own and lets you know with a notification; one click updates and reopens it. After updating, another notification shows what changed, and the What's new page in Settings keeps the history of every version. You can turn the checks off in Settings → General.
 
 ## Requirements
 

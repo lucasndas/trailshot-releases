@@ -14,8 +14,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/lucasndas/trailshot-releases/releases/latest/download/trailshot-setup.exe"><b>Baixar para Windows</b></a> (instalador de 4 MB)
-  &nbsp;&nbsp;&nbsp;
+  <a href="https://get.microsoft.com/installer/download/9NTB55V2XNVS?referrer=appbadge&source=github"><picture><source media="(prefers-color-scheme: dark)" srcset="https://get.microsoft.com/images/pt-br%20light.svg"><img src="https://get.microsoft.com/images/pt-br%20dark.svg" width="200" alt="Baixar na Microsoft Store"></picture></a>
+</p>
+
+<p align="center">
   <a href="#conectar-o-seu-agente">Conectar o seu agente</a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://trailshot.app/pt/">trailshot.app</a>
@@ -296,15 +298,16 @@ Toda mudança vale na hora, sem botão de salvar. Os atalhos são configuráveis
 
 ## Instalação
 
-1. Baixe o **[trailshot-setup.exe](https://github.com/lucasndas/trailshot-releases/releases/latest/download/trailshot-setup.exe)** (sempre a versão mais recente).
-2. Abra o instalador. Ele instala só para o seu usuário, sem pedir senha de administrador.
-3. O Trailshot fica na bandeja, perto do relógio. Clique com o botão direito para abrir as Configurações.
+1. Instale pela **[Microsoft Store](https://get.microsoft.com/installer/download/9NTB55V2XNVS?referrer=appbadge&source=github)**: o link baixa um instalador pequeno da Microsoft que coloca o Trailshot no seu PC, sem aviso do Windows. Também está na [página da loja](https://apps.microsoft.com/detail/9NTB55V2XNVS).
+2. O Trailshot fica na bandeja, perto do relógio. Clique com o botão direito para abrir as Configurações.
 
 Depois: [conecte o seu agente](#conectar-o-seu-agente).
 
+**Prefere sem a loja?** Baixe o **[trailshot-setup.exe](https://github.com/lucasndas/trailshot-releases/releases/latest/download/trailshot-setup.exe)** (4 MB, sempre a versão mais recente) e abra. Ele instala só para o seu usuário, sem pedir senha de administrador, e recebe as versões novas assim que saem.
+
 Prefere não instalar? Baixe o **trailshot.exe** da [versão mais recente](https://github.com/lucasndas/trailshot-releases/releases/latest) e abra direto (as ações do agente precisam do instalador, que traz o componente agent-desktop).
 
-**"O Windows protegeu o computador"**: é o SmartScreen; o instalador ainda não tem assinatura digital, então o Windows mostra esse aviso na primeira vez. Clique em *Mais informações* e depois em *Executar assim mesmo*.
+**"O Windows protegeu o computador"** (só no instalador do GitHub ou no `trailshot.exe`): é o SmartScreen; eles ainda não têm assinatura digital, então o Windows mostra esse aviso na primeira vez. Clique em *Mais informações* e depois em *Executar assim mesmo*.
 
 **Para conferir o download**, baixe o `SHA256SUMS.txt` da mesma [versão](https://github.com/lucasndas/trailshot-releases/releases/latest) e, no PowerShell, na pasta do download, rode `Get-FileHash .\trailshot-setup.exe`. O `Hash` que aparece tem que ser igual ao da linha de `trailshot-setup.exe` no `SHA256SUMS.txt` (maiúsculas ou minúsculas não importam).
 
@@ -314,7 +317,7 @@ Prefere não instalar? Baixe o **trailshot.exe** da [versão mais recente](https
 
 ## Atualizações
 
-O Trailshot procura versões novas sozinho e avisa com uma notificação; um clique atualiza e abre de novo. Depois de atualizar, outra notificação mostra o que mudou, e a página Novidades nas Configurações guarda o histórico de todas as versões. Dá para desligar a busca em Configurações → Geral.
+Instalado pela Microsoft Store, a própria loja atualiza (a versão nova chega lá depois da certificação da Microsoft). Pelo instalador do GitHub, o Trailshot procura versões novas sozinho e avisa com uma notificação; um clique atualiza e abre de novo. Depois de atualizar, outra notificação mostra o que mudou, e a página Novidades nas Configurações guarda o histórico de todas as versões. Dá para desligar a busca em Configurações → Geral.
 
 ## Requisitos
 
