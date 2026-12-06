@@ -27,7 +27,7 @@
   <a href="https://github.com/lucasndas/trailshot-releases/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/lucasndas/trailshot-releases?label=latest&color=1968c8"></a>
 </p>
 
-Works with **Claude Code, Cursor, VS Code, Claude Desktop, Codex** and other apps that support MCP, the open standard agents use to call tools. For you, there's instant Print Screen, correct HDR colors, video and GIF.
+Works with **Claude Code, Cursor, VS Code, Claude Desktop, Codex** and other MCP agents. For you: instant Print Screen, correct HDR colors, video and GIF.
 
 **Free** for Windows 10 and 11 (64-bit). No account, no telemetry. Closed source: this repository holds the installers and release notes.
 

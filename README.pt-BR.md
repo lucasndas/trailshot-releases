@@ -27,7 +27,7 @@
   <a href="https://github.com/lucasndas/trailshot-releases/releases/latest"><img alt="Versão mais recente" src="https://img.shields.io/github/v/release/lucasndas/trailshot-releases?label=mais%20recente&color=1968c8"></a>
 </p>
 
-Funciona com **Claude Code, Cursor, VS Code, Claude Desktop, Codex** e outros programas compatíveis com MCP, o padrão aberto que os agentes usam para chamar ferramentas. Para você: Print Screen instantâneo, cores certas no HDR, vídeo e GIF.
+Funciona com **Claude Code, Cursor, VS Code, Claude Desktop, Codex** e outros agentes com MCP. Para você: Print Screen instantâneo, cores certas no HDR, vídeo e GIF.
 
 **Grátis** para Windows 10 e 11 (64 bits). Sem conta e sem telemetria. Código fechado: este repositório guarda os instaladores e as notas das versões.
 
