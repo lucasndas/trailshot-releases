@@ -1,0 +1,21 @@
+{
+  "name": "trailshot",
+  "version": "0.2.26",
+  "description": "Screenshots and screen recording on Windows for AI agents: capture any app with correct HDR colors, mark it up, record MP4 or GIF. Requires the free Trailshot app (trailshot.app).",
+  "mcpServers": {
+    "trailshot": {
+      "command": "${LOCALAPPDATA}/Programs/Trailshot/trailshot.exe",
+      "args": ["--mcp"],
+      "env": { "TRAILSHOT_TOKEN": "${TRAILSHOT_TOKEN}" }
+    }
+  },
+  "contextFileName": "GEMINI.md",
+  "settings": [
+    {
+      "name": "Trailshot access token",
+      "description": "From Trailshot → Settings → AI agents → Access token (Copy). Turn on Allow AI agents there first.",
+      "envVar": "TRAILSHOT_TOKEN",
+      "sensitive": true
+    }
+  ]
+}

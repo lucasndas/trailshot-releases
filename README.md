@@ -115,6 +115,23 @@ claude mcp add --scope user trailshot --env TRAILSHOT_TOKEN=YOUR_TOKEN -- "$env:
 codex mcp add trailshot --env TRAILSHOT_TOKEN=YOUR_TOKEN -- "$env:LOCALAPPDATA\Programs\Trailshot\trailshot.exe" --mcp
 ```
 
+**Claude Code plugin** (adds the *document-a-flow* skill too): in Claude Code, run
+
+```
+/plugin marketplace add lucasndas/trailshot-releases
+/plugin install trailshot@trailshot
+```
+
+and paste your access token when it asks.
+
+**Gemini CLI extension:**
+
+```powershell
+gemini extensions install https://github.com/lucasndas/trailshot-releases
+```
+
+It asks for your access token during install.
+
 Writing it by hand, replace `YOUR_TOKEN` with your access token (Copy, next to Access token) and, in the JSON, `YOUR_USER` with your Windows user folder. Easiest is to paste what Trailshot copies, which comes ready. Trailshot runs as a local stdio MCP server: no network port. Keep the token in your user-level settings, not in a project file you commit; if it leaks, click **New token** in Settings.
 
 <details>

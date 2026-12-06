@@ -1,0 +1,26 @@
+{
+  "name": "trailshot",
+  "displayName": "Trailshot",
+  "version": "0.2.26",
+  "description": "Screenshots and screen recording on Windows for AI agents: capture any app with correct HDR colors, mark it up, record MP4 or GIF, and document flows step by step. Requires the free Trailshot app (trailshot.app).",
+  "author": { "name": "Lucas Novais", "url": "https://trailshot.app" },
+  "homepage": "https://trailshot.app/docs/mcp/",
+  "repository": "https://github.com/lucasndas/trailshot-releases",
+  "keywords": ["screenshot", "screen recording", "gif", "hdr", "windows", "annotation", "ui automation", "documentation", "mcp"],
+  "userConfig": {
+    "token": {
+      "type": "string",
+      "title": "Trailshot access token",
+      "description": "From Trailshot → Settings → AI agents → Access token (Copy). Turn on Allow AI agents there first.",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "trailshot": {
+      "command": "${LOCALAPPDATA}/Programs/Trailshot/trailshot.exe",
+      "args": ["--mcp"],
+      "env": { "TRAILSHOT_TOKEN": "${user_config.token}" }
+    }
+  }
+}

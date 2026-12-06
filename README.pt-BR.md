@@ -115,6 +115,23 @@ claude mcp add --scope user trailshot --env TRAILSHOT_TOKEN=SUA_CHAVE -- "$env:L
 codex mcp add trailshot --env TRAILSHOT_TOKEN=SUA_CHAVE -- "$env:LOCALAPPDATA\Programs\Trailshot\trailshot.exe" --mcp
 ```
 
+**Plugin do Claude Code** (traz também a skill *document-a-flow*, que documenta um fluxo passo a passo): no Claude Code, rode
+
+```
+/plugin marketplace add lucasndas/trailshot-releases
+/plugin install trailshot@trailshot
+```
+
+e cole sua chave de acesso quando ele pedir.
+
+**Extensão do Gemini CLI:**
+
+```powershell
+gemini extensions install https://github.com/lucasndas/trailshot-releases
+```
+
+Ela pede a chave de acesso durante a instalação.
+
 Escrevendo à mão, troque `SUA_CHAVE` pela sua chave de acesso (Copiar, ao lado de Chave de acesso) e, no JSON, `SEU_USUARIO` pela pasta do seu usuário do Windows. O mais fácil é colar o que o Trailshot copia, que já vem pronto. O Trailshot funciona como servidor MCP local via stdio: sem porta de rede. Guarde a chave nas configurações do seu usuário, não num arquivo de projeto que vai para o git; se ela vazar, clique em **Gerar nova** nas Configurações.
 
 <details>

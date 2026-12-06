@@ -1,0 +1,16 @@
+{
+  "name": "trailshot",
+  "owner": { "name": "Lucas Novais", "url": "https://trailshot.app" },
+  "metadata": {
+    "description": "Trailshot for Claude Code: screenshots and screen recording on Windows for agents."
+  },
+  "plugins": [
+    {
+      "name": "trailshot",
+      "source": "./plugins/trailshot",
+      "description": "Screenshots and screen recording on Windows for AI agents: capture any app with correct HDR colors, mark it up, record MP4 or GIF, and document flows step by step.",
+      "category": "productivity",
+      "homepage": "https://trailshot.app/docs/mcp/"
+    }
+  ]
+}

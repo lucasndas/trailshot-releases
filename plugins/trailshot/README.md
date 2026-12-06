@@ -1,0 +1,28 @@
+# Trailshot plugin for Claude Code
+
+Screenshots and screen recording on Windows for Claude. With this plugin Claude can capture a monitor, a region or a single window (even when it is covered) with correct colors when HDR is on, draw arrows, boxes, text and blur on the image, record MP4 or GIF, and find the exact position of buttons and fields through UI Automation. Agent actions (clicking and typing in apps) are a separate opt-in in the app.
+
+It also adds the **document-a-flow** skill: ask Claude to "document how to do X" and it produces a numbered set of annotated screenshots, checked one by one, with personal data blurred.
+
+## Requirements
+
+- Windows 10 or 11.
+- The free **Trailshot app**, installed from [trailshot.app](https://trailshot.app) (default location `%LOCALAPPDATA%\Programs\Trailshot`).
+- In Trailshot → Settings → AI agents: turn on **Allow AI agents** and copy the **access token**.
+
+## Install
+
+```
+/plugin marketplace add lucasndas/trailshot-releases
+/plugin install trailshot@trailshot
+```
+
+Claude Code asks for the access token when the plugin is enabled; it is stored as a secret.
+
+## Privacy
+
+Everything stays on your PC: the MCP server talks to the Trailshot app over a local pipe, with no network port, and only programs running as your Windows user can connect. You choose in the app whether each use is asked first or only shown. See the [privacy policy](https://trailshot.app/privacy/) and the [MCP reference](https://trailshot.app/docs/mcp/).
+
+## Support
+
+[Issues](https://github.com/lucasndas/trailshot-releases/issues) · hello@trailshot.app
