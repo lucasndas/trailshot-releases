@@ -136,6 +136,8 @@ codex plugin add trailshot@trailshot
 ```powershell
 gemini extensions install https://github.com/lucasndas/trailshot-releases
 ```
+
+Installed from the **Microsoft Store**? The buttons in Trailshot already use the right path. If you type a command yourself, use `%LOCALAPPDATA%\Microsoft\WindowsApps\trailshot.exe` instead of `%LOCALAPPDATA%\Programs\Trailshot\trailshot.exe`. The plugins and the Gemini extension find either one.
 <!-- /gerado:conectar-md -->
 
 Writing it by hand, replace `YOUR_TOKEN` with your access token (Copy, next to Access token) and, in the JSON, `YOUR_USER` with your Windows user folder. Easiest is to paste what Trailshot copies, which comes ready. Trailshot runs as a local stdio MCP server: no network port. Keep the token in your user-level settings, not in a project file you commit; if it leaks, click **New token** in Settings.

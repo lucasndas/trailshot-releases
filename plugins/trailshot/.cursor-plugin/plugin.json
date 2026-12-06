@@ -11,8 +11,8 @@
   "mcpServers": {
     "trailshot": {
       "type": "stdio",
-      "command": "${userHome}/AppData/Local/Programs/Trailshot/trailshot.exe",
-      "args": ["--mcp"],
+      "command": "cmd.exe",
+      "args": ["/d", "/c", "(pushd %LOCALAPPDATA%\\Programs\\Trailshot 2>nul || pushd %LOCALAPPDATA%\\Microsoft\\WindowsApps) && .\\trailshot.exe --mcp"],
       "env": { "TRAILSHOT_TOKEN": "${TRAILSHOT_TOKEN}" }
     }
   },

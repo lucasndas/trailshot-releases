@@ -4,8 +4,8 @@
   "description": "Screenshots and screen recording on Windows for AI agents: capture any app with correct HDR colors, mark it up, record MP4 or GIF. Requires the free Trailshot app (trailshot.app).",
   "mcpServers": {
     "trailshot": {
-      "command": "${LOCALAPPDATA}/Programs/Trailshot/trailshot.exe",
-      "args": ["--mcp"],
+      "command": "cmd.exe",
+      "args": ["/d", "/c", "(pushd %LOCALAPPDATA%\\Programs\\Trailshot 2>nul || pushd %LOCALAPPDATA%\\Microsoft\\WindowsApps) && .\\trailshot.exe --mcp"],
       "env": { "TRAILSHOT_TOKEN": "${TRAILSHOT_TOKEN}" }
     }
   },

@@ -4,7 +4,7 @@ Screenshots and screen recording on Windows for Codex: capture a monitor, a regi
 
 ## Requirements
 
-- Windows 10 or 11 and the free **Trailshot app** from [trailshot.app](https://trailshot.app), in its default location (`%LOCALAPPDATA%\Programs\Trailshot`).
+- Windows 10 or 11 and the free **Trailshot app** from [trailshot.app](https://trailshot.app), in its default location (`%LOCALAPPDATA%\Programs\Trailshot`), or from the [Microsoft Store](https://apps.microsoft.com/detail/9NTB55V2XNVS). The plugin finds either one.
 - In Trailshot, Settings, **AI agents**: turn on **Allow AI agents** and copy the **access token**.
 
 ## Install

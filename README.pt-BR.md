@@ -136,6 +136,8 @@ codex plugin add trailshot@trailshot
 ```powershell
 gemini extensions install https://github.com/lucasndas/trailshot-releases
 ```
+
+Instalou pela **Microsoft Store**? Os botões do Trailshot já usam o caminho certo. Se for digitar um comando à mão, use `%LOCALAPPDATA%\Microsoft\WindowsApps\trailshot.exe` no lugar de `%LOCALAPPDATA%\Programs\Trailshot\trailshot.exe`. Os plugins e a extensão do Gemini acham qualquer um dos dois.
 <!-- /gerado:conectar-md -->
 
 Escrevendo à mão, troque `SUA_CHAVE` pela sua chave de acesso (Copiar, ao lado de Chave de acesso) e, no JSON, `SEU_USUARIO` pela pasta do seu usuário do Windows. O mais fácil é colar o que o Trailshot copia, que já vem pronto. O Trailshot funciona como servidor MCP local via stdio: sem porta de rede. Guarde a chave nas configurações do seu usuário, não num arquivo de projeto que vai para o git; se ela vazar, clique em **Gerar nova** nas Configurações.

@@ -7,7 +7,7 @@ It also adds the **document-a-flow** skill: ask Claude to "document how to do X"
 ## Requirements
 
 - Windows 10 or 11.
-- The free **Trailshot app**, installed from [trailshot.app](https://trailshot.app) (default location `%LOCALAPPDATA%\Programs\Trailshot`).
+- The free **Trailshot app**, from [trailshot.app](https://trailshot.app) (default location `%LOCALAPPDATA%\Programs\Trailshot`) or from the [Microsoft Store](https://apps.microsoft.com/detail/9NTB55V2XNVS). The plugin finds either one.
 - In Trailshot → Settings → AI agents: turn on **Allow AI agents** and copy the **access token**.
 
 ## Install
