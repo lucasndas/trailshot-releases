@@ -1,0 +1,43 @@
+{
+  "name": "trailshot",
+  "version": "0.2.26",
+  "description": "Screenshots and screen recording on Windows for AI agents: capture any app with correct HDR colors, mark it up, record MP4 or GIF, and document flows step by step. Requires the free Trailshot app (trailshot.app).",
+  "author": {
+    "name": "Lucas Novais",
+    "url": "https://trailshot.app"
+  },
+  "homepage": "https://trailshot.app/docs/mcp/",
+  "repository": "https://github.com/lucasndas/trailshot-releases",
+  "license": "SEE LICENSE IN https://trailshot.app/terms/",
+  "keywords": [
+    "screenshot",
+    "screen recording",
+    "gif",
+    "hdr",
+    "windows",
+    "annotation",
+    "ui automation",
+    "mcp"
+  ],
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Trailshot",
+    "shortDescription": "Windows screenshots and recordings",
+    "longDescription": "Trailshot is a free screenshot and screen recording app for Windows 10 and 11. With this plugin Codex can capture a monitor, a region or a single window (even when it is covered) with correct colors when HDR is on, draw arrows, boxes, text and blur on the image, record MP4 or GIF, and find the exact position of buttons and fields through UI Automation. Agent actions (clicking and typing in apps) are a separate opt-in in the app. It also adds the document-a-flow skill.\n\nRequires the Trailshot app (https://trailshot.app). In Trailshot, Settings, AI agents: turn on Allow AI agents, copy the access token and save it as the TRAILSHOT_TOKEN user environment variable (PowerShell: setx TRAILSHOT_TOKEN \"<token>\"), then restart Codex. Everything stays on your PC: no network port.",
+    "developerName": "Lucas Novais",
+    "category": "Productivity",
+    "capabilities": [],
+    "defaultPrompt": [
+      "document how to change this setting, with marked screenshots",
+      "take a screenshot of the app window and check the layout",
+      "record a GIF of these clicks"
+    ],
+    "websiteURL": "https://trailshot.app",
+    "privacyPolicyURL": "https://trailshot.app/privacy/",
+    "termsOfServiceURL": "https://trailshot.app/terms/",
+    "supportURL": "https://github.com/lucasndas/trailshot-releases/issues",
+    "logo": "./assets/logo.png",
+    "brandColor": "#1968C8"
+  }
+}

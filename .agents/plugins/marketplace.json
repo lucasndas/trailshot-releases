@@ -1,0 +1,20 @@
+{
+  "name": "trailshot",
+  "interface": {
+    "displayName": "Trailshot"
+  },
+  "plugins": [
+    {
+      "name": "trailshot",
+      "source": {
+        "source": "local",
+        "path": "./plugins/trailshot-codex"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

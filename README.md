@@ -115,6 +115,14 @@ claude mcp add --scope user trailshot --env TRAILSHOT_TOKEN=YOUR_TOKEN -- "$env:
 codex mcp add trailshot --env TRAILSHOT_TOKEN=YOUR_TOKEN -- "$env:LOCALAPPDATA\Programs\Trailshot\trailshot.exe" --mcp
 ```
 
+**Codex plugin** (adds the *document-a-flow* skill too): save your access token once as a user environment variable, then add the marketplace and restart Codex:
+
+```powershell
+setx TRAILSHOT_TOKEN "YOUR_TOKEN"
+codex plugin marketplace add lucasndas/trailshot-releases
+codex plugin add trailshot@trailshot
+```
+
 **Claude Code plugin** (adds the *document-a-flow* skill too): in Claude Code, run
 
 ```
