@@ -325,7 +325,8 @@ Windows 10 ou 11, 64 bits. Nas edições "N" do Windows, a gravação de vídeo 
 
 ## Suporte, privacidade e termos
 
-- Achou um problema ou tem uma ideia? [Abra um problema no GitHub](https://github.com/lucasndas/trailshot-releases/issues).
+- Achou um problema ou tem uma ideia? [Abra um problema no GitHub](https://github.com/lucasndas/trailshot-releases/issues/new/choose).
+- Gosta do Trailshot? [Patrocine no GitHub Sponsors](https://github.com/sponsors/lucasndas) ou deixe uma avaliação na [Microsoft Store](https://apps.microsoft.com/detail/9NTB55V2XNVS). Tudo o que ele faz hoje continua grátis; outros jeitos de ajudar estão em [trailshot.app/pt/apoiar](https://trailshot.app/pt/apoiar/).
 - Algo em particular, ou um problema de segurança? Escreva para hello@trailshot.app (para segurança, com "Segurança" no assunto; [detalhes](https://trailshot.app/pt/seguranca/)).
 - [Política de privacidade](https://trailshot.app/pt/privacidade/) e [termos de uso](https://trailshot.app/pt/termos/).
 

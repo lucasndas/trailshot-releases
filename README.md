@@ -323,7 +323,8 @@ Windows 10 or 11, 64-bit. On "N" editions of Windows, video recording needs the 
 
 ## Support, privacy and terms
 
-- Found a bug or have an idea? [Open an issue](https://github.com/lucasndas/trailshot-releases/issues).
+- Found a bug or have an idea? [Open an issue](https://github.com/lucasndas/trailshot-releases/issues/new/choose).
+- Like Trailshot? [Sponsor it on GitHub](https://github.com/sponsors/lucasndas) or leave a review on the [Microsoft Store](https://apps.microsoft.com/detail/9NTB55V2XNVS). Everything it does today stays free; more ways to help at [trailshot.app/support](https://trailshot.app/support/).
 - Anything private, or a security problem? Write to hello@trailshot.app (for security, with "Security" in the subject; [details](https://trailshot.app/security/)).
 - [Privacy policy](https://trailshot.app/privacy/) and [terms of use](https://trailshot.app/terms/).
 

@@ -1,0 +1,32 @@
+name: "Ideia ou sugestão / Idea or suggestion"
+description: "O que falta ou o que poderia ser melhor / What's missing or could be better"
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Saber como você usa o Trailshot decide o que vem a seguir. Pode escrever em português ou em inglês.
+        How you use Trailshot decides what comes next. Portuguese or English is fine.
+  - type: textarea
+    id: ideia
+    attributes:
+      label: "O que você quer fazer? / What do you want to do?"
+      description: "Conte a situação, não só a solução. / Describe the situation, not just the solution."
+    validations:
+      required: true
+  - type: dropdown
+    id: uso
+    attributes:
+      label: "Como você usa o Trailshot? / How do you use Trailshot?"
+      options:
+        - "Com um agente de IA / With an AI agent"
+        - "Print e gravação do dia a dia / Everyday screenshots and recording"
+        - "Os dois / Both"
+  - type: dropdown
+    id: importancia
+    attributes:
+      label: "Quanto isso importa para você? / How much does this matter to you?"
+      options:
+        - "Seria bom ter / Nice to have"
+        - "Eu usaria toda semana / I'd use it every week"
+        - "Eu pagaria por isso / I'd pay for it"

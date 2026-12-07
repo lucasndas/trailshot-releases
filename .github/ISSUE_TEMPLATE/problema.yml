@@ -1,0 +1,44 @@
+name: "Problema / Bug"
+description: "Algo não funciona como deveria / Something doesn't work as it should"
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por avisar! Pode escrever em português ou em inglês. Não cole prints com dados pessoais.
+        Thanks for reporting! Portuguese or English is fine. Don't paste screenshots with personal data.
+  - type: textarea
+    id: o-que
+    attributes:
+      label: "O que aconteceu? / What happened?"
+      description: "E o que você esperava que acontecesse. / And what you expected to happen."
+    validations:
+      required: true
+  - type: textarea
+    id: passos
+    attributes:
+      label: "Como repetir / Steps to reproduce"
+      placeholder: "1. ...\n2. ..."
+  - type: input
+    id: versao
+    attributes:
+      label: "Versão do Trailshot / Trailshot version"
+      description: "Aparece no menu da bandeja, acima de Novidades. / Shown in the tray menu, above What's new."
+  - type: dropdown
+    id: instalacao
+    attributes:
+      label: "Instalado pela / Installed from"
+      options:
+        - "Microsoft Store"
+        - "Instalador do GitHub / GitHub installer"
+        - "trailshot.exe sem instalar / trailshot.exe without installing"
+  - type: input
+    id: windows
+    attributes:
+      label: "Windows e monitores / Windows and monitors"
+      placeholder: "Windows 11 24H2, 2 monitores, um com HDR / 2 monitors, one with HDR"
+  - type: input
+    id: agente
+    attributes:
+      label: "Agente de IA, se usou / AI agent, if any"
+      placeholder: "Claude Code, Cursor, Codex..."
