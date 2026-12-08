@@ -1,6 +1,6 @@
 {
   "name": "trailshot",
-  "version": "0.2.34",
+  "version": "0.2.35",
   "description": "Screenshots and screen recording on Windows for AI agents: capture any app with correct HDR colors, mark it up, record MP4 or GIF. Requires the free Trailshot app (trailshot.app).",
   "mcpServers": {
     "trailshot": {
